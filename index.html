@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V.I.S Beauty Studio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:black;
+padding:20px 40px;
+position:sticky;
+top:0;
+z-index:1000;
+border-bottom:1px solid #222;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1300px;
+margin:auto;
+}
+
+.logo{
+color:#d4af37;
+font-size:28px;
+font-weight:bold;
+text-decoration:none;
+}
+
+.menu{
+display:flex;
+gap:25px;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#d4af37;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1600&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:800px;
+}
+
+.hero-logo{
+width:180px;
+height:180px;
+border-radius:50%;
+margin:auto;
+margin-bottom:30px;
+overflow:hidden;
+border:4px solid white;
+}
+
+.hero-logo img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero h1{
+font-size:72px;
+margin-bottom:20px;
+color:#d4af37;
+}
+
+.hero p{
+font-size:24px;
+color:#ddd;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 40px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+font-size:20px;
+border-radius:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+section{
+padding:90px 40px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-size:48px;
+margin-bottom:60px;
+color:#d4af37;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:#161616;
+padding:30px;
+border-radius:15px;
+border:1px solid #2c2c2c;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#d4af37;
+}
+
+.card h3{
+color:#d4af37;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.price{
+font-size:24px;
+margin-top:20px;
+font-weight:bold;
+}
+
+.team{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:25px;
+}
+
+.master{
+background:#161616;
+border-radius:15px;
+overflow:hidden;
+border:1px solid #2c2c2c;
+transition:0.3s;
+}
+
+.master:hover{
+transform:translateY(-6px);
+border-color:#d4af37;
+}
+
+.master img{
+width:100%;
+height:380px;
+object-fit:cover;
+}
+
+.master-info{
+padding:25px;
+}
+
+.master-info h3{
+font-size:30px;
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.role{
+font-weight:bold;
+margin-bottom:15px;
+}
+
+.master-info p{
+color:#ddd;
+margin-bottom:18px;
+}
+
+.master-info a{
+display:block;
+color:white;
+text-decoration:none;
+margin-bottom:10px;
+}
+
+.master-info a:hover{
+color:#d4af37;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:20px;
+}
+
+form{
+max-width:600px;
+margin:40px auto 0;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea,select{
+padding:16px;
+border:none;
+border-radius:8px;
+font-size:16px;
+}
+
+textarea{
+min-height:140px;
+resize:vertical;
+}
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+border-top:1px solid #222;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:44px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.menu{
+display:none;
+}
+
+section{
+padding:60px 20px;
+}
+
+.master img{
+height:320px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<a href="#" class="logo">
+V.I.S Beauty Studio
+</a>
+
+<div class="menu">
+<a href="#services">Pakalpojumi</a>
+<a href="#team">Meistari</a>
+<a href="#contact">Kontakti</a>
+</div>
+
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-logo">
+<img src="logo.png">
+</div>
+
+<h1>V.I.S Beauty Studio</h1>
+
+<p>
+Profesionāla skaistumkopšanas studija Rīgā.
+Matu kopšana, manikīrs, PMU, lāzerepilācija
+un premium procedūras.
+</p>
+
+<a href="#contact" class="btn">
+Pieteikties
+</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<h2 class="section-title">
+Pakalpojumi
+</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Matu krāsošana</h3>
+<p>
+Sakņu krāsošana, tonēšana,
+airtouch, blond, shatush,
+krāsas noņemšana.
+</p>
+<div class="price">50€ - 250€</div>
+</div>
+
+<div class="card">
+<h3>Griezumi</h3>
+<p>
+Sieviešu, vīriešu,
+bērnu griezumi,
+ieveidošana.
+</p>
+<div class="price">10€ - 35€</div>
+</div>
+
+<div class="card">
+<h3>Hair SPA</h3>
+<p>
+Botox, laminēšana,
+Joico K-Pak,
+Ultimate Repair.
+</p>
+<div class="price">15€ - 70€</div>
+</div>
+
+<div class="card">
+<h3>Lāzerepilācija</h3>
+<p>
+Visa seja, bikini,
+paduses, kājas,
+rokas, mugura.
+</p>
+<div class="price">15€ - 70€</div>
+</div>
+
+<div class="card">
+<h3>Permanentais grims</h3>
+<p>
+Uzacis, lūpas,
+starpskropstu līnija,
+korekcija.
+</p>
+<div class="price">50€ - 110€</div>
+</div>
+
+<div class="card">
+<h3>Manikīrs</h3>
+<p>
+Kombinētais manikīrs,
+gēllaka,
+nagu dizains.
+</p>
+<div class="price">20€ - 35€</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ВСТАВЬ ЭТО В <section id="team"> -->
+
+<section id="team">
+
+<div class="container">
+
+<h2 class="section-title">
+Mūsu meistari
+</h2>
+
+<div class="team">
+
+<!-- VICTORIA -->
+<div class="master">
+
+<img src="victoria.jpg" alt="Victoria">
+
+<div class="master-info">
+
+<h3>Victoria</h3>
+
+<div class="role">
+Parikmahers-stilists / kolorists
+</div>
+
+<p>
+17+ gadi profesijā.
+Specializējas unikālu toņu radīšanā
+un sarežģītās krāsošanās tehnikās.
+</p>
+
+<a href="tel:+37124425571">
+📞 +371 24425571
+</a>
+
+<a href="https://www.instagram.com/viktorija.v.hairdresser/" target="_blank">
+📷 @viktorija.v.hairdresser
+</a>
+
+</div>
+</div>
+
+<!-- SVETLANA -->
+<div class="master">
+
+<img src="svetlana.jpg" alt="Svetlana">
+
+<div class="master-info">
+
+<h3>Svetlana</h3>
+
+<div class="role">
+Parikmahers-stilists
+</div>
+
+<p>
+15+ gadi profesijā.
+Specializējas matu griezumos
+un matu kopšanā.
+</p>
+
+<a href="tel:+37128219287">
+📞 +371 28219287
+</a>
+
+<a href="https://www.instagram.com/svetljachek07/" target="_blank">
+📷 @svetljachek07
+</a>
+
+</div>
+</div>
+
+<!-- ILONA -->
+<div class="master">
+
+<img src="ilona.jpg" alt="Ilona">
+
+<div class="master-info">
+
+<h3>Ilona</h3>
+
+<div class="role">
+Parikmahers-stilists / kolorists
+</div>
+
+<p>
+Profesionāli matu griezumi,
+ieveidošana un sarežģīta
+matu krāsošana.
+</p>
+
+<a href="tel:+37125310024">
+📞 +371 25310024
+</a>
+
+<a href="https://www.instagram.com/ilona_aleksejeva/" target="_blank">
+📷 @ilona_aleksejeva
+</a>
+
+</div>
+</div>
+
+<!-- JULIJA -->
+<div class="master">
+
+<img src="julija.jpg" alt="Julija">
+
+<div class="master-info">
+
+<h3>Jūlija</h3>
+
+<div class="role">
+Kosmetologs / masieris
+</div>
+
+<p>
+Sejas un ķermeņa procedūras,
+mezoterapija, masāžas
+un vaksings.
+</p>
+
+<a href="tel:+37123229060">
+📞 +371 23229060
+</a>
+
+<a href="https://www.instagram.com/frizzante_beauty/" target="_blank">
+📷 @frizzante_beauty
+</a>
+
+</div>
+</div>
+
+<!-- ANASTASIJA -->
+<div class="master">
+
+<img src="anastasija.jpg" alt="Anastasija">
+
+<div class="master-info">
+
+<h3>Anastasija</h3>
+
+<div class="role">
+Lāzerepilācija / PMU
+</div>
+
+<p>
+Soprano Titanium lāzers
+un permanentais grims.
+</p>
+
+<a href="tel:+37126884454">
+📞 +371 26884454
+</a>
+
+<a href="https://www.instagram.com/jaroslavceva_pmu_and_laser/" target="_blank">
+📷 @jaroslavceva_pmu_and_laser
+</a>
+
+</div>
+</div>
+
+<!-- VERONIKA -->
+<div class="master">
+
+<img src="veronika.jpg" alt="Veronika">
+
+<div class="master-info">
+
+<h3>Veronika</h3>
+
+<div class="role">
+Manikīra meistars
+</div>
+
+<p>
+Kombinētais manikīrs,
+gēllaka, nagu dizains
+un korekcija.
+</p>
+
+<a href="tel:+37120383072">
+📞 +371 20383072
+</a>
+
+<a href="https://www.instagram.com/ziver_nails/" target="_blank">
+📷 @ziver_nails
+</a>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+Pieteikšanās
+</h2>
+
+<p>📍 Latgales iela 322, Rīga</p>
+<p>📞 +371 24425571</p>
+<p>📷 @v.i.s.beautystudio</p>
+
+<form>
+
+<input type="text" placeholder="Jūsu vārds">
+
+<input type="tel" placeholder="Telefona numurs">
+
+<select>
+<option>Izvēlieties pakalpojumu</option>
+<option>Matu krāsošana</option>
+<option>Griezums</option>
+<option>Hair SPA</option>
+<option>Lāzerepilācija</option>
+<option>PMU</option>
+<option>Manikīrs</option>
+</select>
+
+<textarea placeholder="Komentārs"></textarea>
+
+<button class="btn">
+Nosūtīt pieteikumu
+</button>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+© 2026 V.I.S Beauty Studio
+</footer>
+
+</body>
+</html>
